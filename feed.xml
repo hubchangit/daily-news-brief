@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:04:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:40:15 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Fri, 04 Dec 2026 19:04:59 +0800</pubDate>
+    <pubDate>Sat, 05 Dec 2026 11:40:15 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,45 +19,45 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/04)</title>
-      <description><![CDATA[妹豬: 嘩！今朝凍凍地又濕立立，搞到我肚餓想食個豐富早餐呀！
+      <title>早晨！Deep Dive (12/05)</title>
+      <description><![CDATA[妹豬: 哎吔！今日個天又濕立立，搞到我個頭毛燥到癲咗！仲要肚餓到扁添，阿哥你買咗燒賣未呀？
 
-哥哥: 早晨。天文台話今日大致多雲，日間最高去到27度左右，大家出門口記得留意下天氣喇。歡迎收睇今日嘅《香港早晨》。
+哥哥: 早晨呀咁多位觀眾。妹豬你咪掛住食啦，今日2026年12月5號，天文台話一股偏東氣流正影響廣東沿岸，今日大致多雲，初時有一兩陣微雨，下午先有陽光，夜晚仲有薄霧添呀。
 
-哥哥: 首先講返本地頭條，大家關注嘅蔡天鳳碎屍案終於有裁決，涉案嘅前夫一家謀殺罪成，家屬聽到之後當場痛哭，警方都話總算還死者一個公道。
+哥哥: 好，入正題睇吓香港本地新聞。第一單，重溫一下歷史檔案，1986年嘅今日，前港督尤德爵士喺北京突然離世，震動全城。
 
-妹豬: 真係世界大奇觀，呢單嘢癲到震，希望受害者安息啦！
+妹豬: 嘩，呢個真係歷史回憶殺嚟喎！咁第二單呢？
 
-哥哥: 第二單，中大校董會主席落實會去重新審視學位撤銷嘅條例，回應返之前議員提出嘅關注。
+哥哥: 第二單係講香港嘅遊艇經濟。有英國豪華遊艇製造商睇中香港個市場，喺度設立咗佢哋第一個亞洲據點，吸引緊好多海外同埋內地嘅買家添。
 
-妹豬: 唔係掛？咁嚴格？不過做錯事真係要付出代價嘅。
+妹豬: 遊艇世一呀！搭住出海打卡一定超靚！第三單呢？
 
-哥哥: 最後本地新聞，政府嘅飲品容器回收計劃快將實施，市民交還合資格嘅膠樽或者紙包飲品，每個至少可以拎到毫子現金或者電子支付回贈。
+哥哥: 第三單，美國聯國執法同逃犯遣返機構表示，美國好承諾會繼續同香港緊密合作，一齊打擊跨國罪行。
 
-妹豬: 呢個真係世一！又可以環保又有錢收，陣間我要儲埋啲樽去換錢先得！
+哥哥: 跟住睇吓國際新聞速遞：第一，俄羅斯一個核武研發同研究中心發生咗爆炸，造成五人死亡，不過官方話冇輻射威脅。
 
-哥哥: 睇埋全球五大焦點：第一，俄羅斯薩羅夫一個核研究設施發生嚴重事故，造成五人死亡，不過當地官員話冇危險嘅。
+妹豬: 冇威脅都咪話唔驚呀，爆炸喎！
 
-哥哥: 第二，Nvidia阿頭黃仁勳喺美國參議院聽證會上面，承認AI晶片曾經被偷運去中國，仲要面對好多國家安全嘅質詢。
+哥哥: 第二，美國總統公開力撐Nvidia行政總裁黃仁勳，仲話晶片係世上最強大嘅武器，一定要保護佢添。
 
-哥哥: 第三，香港名媛蔡天鳳案判刑喺全球都引起巨大迴響，外媒廣泛報道呢單震驚全城嘅案件。
+妹豬: 黃仁勳真係世一晶片王！
 
-哥哥: 第四，Tesla股東大會喺德州舉行，一班股東狂讚Elon Musk同佢啲機械人計劃，完全冇提SpaceX合併嘅嘢。
+哥哥: 第三，特朗普前國家安全顧問約翰·博爾頓，因為不當處理機密資料同埋分享日記內容，被判咗入獄六個月。
 
-哥哥: 第五，矽谷科技界依家面對緊AI泡沫同領導地位嘅質疑，大家都喺度諗到底邊個先至係真正嘅AI王者。
+哥哥: 第四同第五國際新聞，包括多國政壇最新動態同埋全球供應鏈嘅調整，我哋稍後再詳細跟進。
 
-哥哥: 科技方面，Tesla班股東尋日傾咗成個半鐘機械人同機械人軍團嘅科幻大計，睇嚟未來真係全面自動化。
+哥哥: 最後睇吓科技界。美國有一間好出名嘅車房門開關公司Chamberlain，竟然出咗個新條款，話有權永久使用用戶嘅數據嚟訓練AI！
 
-妹豬: 陣間如果有機械人幫我買早餐就爽嘞！
+妹豬: 唔係掛？開個車房門都要畀人拎去玩AI？私隱去咗邊呀？
 
-哥哥: 發緊夢啦你。今日嘅《香港早晨》到呢度，聽日同一時間再見。
+哥哥: 所以科技呢家嘢真係要小心睇清楚啲條款。好啦，今日嘅「香港早晨」差不多到嘞，多謝大家收睇。
 
-妹豬: 拜拜啦大家！我去搵嘢食先！
+妹豬: 聽朝記得準時起身睇我哋節目呀，拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261204.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261204.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Fri, 04 Dec 2026 19:04:59 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261205.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261205.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 11:40:15 +0800</pubDate>
     </item>
   </channel>
 </rss>

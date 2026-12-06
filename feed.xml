@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:40:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:15:57 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Sat, 05 Dec 2026 11:40:15 +0800</pubDate>
+    <pubDate>Sun, 06 Dec 2026 11:15:57 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,45 +19,43 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/05)</title>
-      <description><![CDATA[妹豬: 哎吔！今日個天又濕立立，搞到我個頭毛燥到癲咗！仲要肚餓到扁添，阿哥你買咗燒賣未呀？
+      <title>早晨！Deep Dive (12/06)</title>
+      <description><![CDATA[妹豬: 嘩！今朝濕到呢，成個蒸籠咁，真係熱到癲咗！焗到我肚都打交呀陰功！
 
-哥哥: 早晨呀咁多位觀眾。妹豬你咪掛住食啦，今日2026年12月5號，天文台話一股偏東氣流正影響廣東沿岸，今日大致多雲，初時有一兩陣微雨，下午先有陽光，夜晚仲有薄霧添呀。
+哥哥: 早晨呀妹豬。天文台話今日係有記錄以來十二月份最高紀錄添，成24.4度呀。歡迎收睇今日嘅《香港早晨》。
 
-哥哥: 好，入正題睇吓香港本地新聞。第一單，重溫一下歷史檔案，1986年嘅今日，前港督尤德爵士喺北京突然離世，震動全城。
+哥哥: 好啦，入正題先。頭條新聞講到，中九龍幹線最後一段終於通車喇！好多市民都話快咗勁多，往返油麻地同啟德方便到震。
 
-妹豬: 嘩，呢個真係歷史回憶殺嚟喎！咁第二單呢？
+妹豬: 真係世一呀！唔使再塞車塞到懷疑人生，以後去九龍灣行街快好多啦！
 
-哥哥: 第二單係講香港嘅遊艇經濟。有英國豪華遊艇製造商睇中香港個市場，喺度設立咗佢哋第一個亞洲據點，吸引緊好多海外同埋內地嘅買家添。
+哥哥: 第二單新聞，啟德體育館依家最緊要係睇吓點樣服務我哋普通香港市民。呢排個場地舉辦咗勁多活動，吸引咗超過七萬人次去呀。
 
-妹豬: 遊艇世一呀！搭住出海打卡一定超靚！第三單呢？
+妹豬: 呢個真，最驚變咗得個吉得物無所用咋嘛！希望多啲平民show，唔好次次都咁貴啦。
 
-哥哥: 第三單，美國聯國執法同逃犯遣返機構表示，美國好承諾會繼續同香港緊密合作，一齊打擊跨國罪行。
+哥哥: 第三單就好有緣分喇，93年喺香港渡輪出世嘅女仔，竟然同當年幫佢接生嘅男士重逢番，真係行咗個大運。「Full circle」呀呢個。
 
-哥哥: 跟住睇吓國際新聞速遞：第一，俄羅斯一個核武研發同研究中心發生咗爆炸，造成五人死亡，不過官方話冇輻射威脅。
+妹豬: 嘩！堅定流呀？咁橋嘅！呢啲情節真係拍戲都未必諗到出嚟，真係溫馨。
 
-妹豬: 冇威脅都咪話唔驚呀，爆炸喎！
+哥哥: 睇完香港新聞，望吓國際頭條。第一，美國軍方用行刑隊處決咗福特胡德基地槍擊案兇手，係自1961年嚟頭一次。
 
-哥哥: 第二，美國總統公開力撐Nvidia行政總裁黃仁勳，仲話晶片係世上最強大嘅武器，一定要保護佢添。
+妹豬: 嘩... 咁激嘅？成幾十年冇試過喎。
 
-妹豬: 黃仁勳真係世一晶片王！
+哥哥: 第二，巴基斯坦一單礦場襲擊，有八個人死咗，入面仲有三個係外國人。第三，美國白宮新發言人由米高華斯接任。
 
-哥哥: 第三，特朗普前國家安全顧問約翰·博爾頓，因為不當處理機密資料同埋分享日記內容，被判咗入獄六個月。
+哥哥: 跟住到科創新聞。布魯克林一個藝術空間因為搞咗個科技公司嘅派對，俾人鬧到飛起仲要公開道歉。
 
-哥哥: 第四同第五國際新聞，包括多國政壇最新動態同埋全球供應鏈嘅調整，我哋稍後再詳細跟進。
+妹豬: 哦？搞個派對都咁大鑊？唔係掛！
 
-哥哥: 最後睇吓科技界。美國有一間好出名嘅車房門開關公司Chamberlain，竟然出咗個新條款，話有權永久使用用戶嘅數據嚟訓練AI！
+哥哥: 最後仲有，十年前摺咗嗰個極度無聊嘅「Yo」App居然宣佈返嚟喇！淨係得個「Yo」字傳嚟傳去嘅App，真係得啖笑。
 
-妹豬: 唔係掛？開個車房門都要畀人拎去玩AI？私隱去咗邊呀？
+妹豬: 吓？「Yo」咗十年都仲有人玩？真係世界奇觀呀！好啦，時間差不多，我要去搵嘢食補充體力先喇。
 
-哥哥: 所以科技呢家嘢真係要小心睇清楚啲條款。好啦，今日嘅「香港早晨」差不多到嘞，多謝大家收睇。
-
-妹豬: 聽朝記得準時起身睇我哋節目呀，拜拜！
+哥哥: 好，今日嘅《香港早晨》就到呢度。聽日同一時間再見啦，拜拜。
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261205.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261205.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Sat, 05 Dec 2026 11:40:15 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261206.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261206.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 11:15:57 +0800</pubDate>
     </item>
   </channel>
 </rss>

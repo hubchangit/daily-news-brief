@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:15:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:28:18 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Sun, 06 Dec 2026 11:15:57 +0800</pubDate>
+    <pubDate>Mon, 07 Dec 2026 11:28:18 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,43 +19,35 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/06)</title>
-      <description><![CDATA[妹豬: 嘩！今朝濕到呢，成個蒸籠咁，真係熱到癲咗！焗到我肚都打交呀陰功！
+      <title>早晨！Deep Dive (12/07)</title>
+      <description><![CDATA[妹豬: 嘩！今日又濕又熱，霉到呢！仲要肚餓到癲，唔係掛咁樣叫人返工？
 
-哥哥: 早晨呀妹豬。天文台話今日係有記錄以來十二月份最高紀錄添，成24.4度呀。歡迎收睇今日嘅《香港早晨》。
+哥哥: 早晨。今日2026年12月7號，天文台話潮濕偏南氣流正影響廣東沿岸，早晚有霧，日間炎熱有一兩陣驟雨。各位早晨，歡迎收睇《香港早晨》。
 
-哥哥: 好啦，入正題先。頭條新聞講到，中九龍幹線最後一段終於通車喇！好多市民都話快咗勁多，往返油麻地同啟德方便到震。
+哥哥: 入正題先。第一單，有退役警官警告，話無論用幾多無人機或者監控鏡頭，機械人永遠取代唔到人類嘅觸感，決定嘅法律同道德責任仲係要人去上身。
 
-妹豬: 真係世一呀！唔使再塞車塞到懷疑人生，以後去九龍灣行街快好多啦！
+妹豬: 即係話AI幾醒都好，鑊就要人去背？真係陰功！
 
-哥哥: 第二單新聞，啟德體育館依家最緊要係睇吓點樣服務我哋普通香港市民。呢排個場地舉辦咗勁多活動，吸引咗超過七萬人次去呀。
+哥哥: 第二單，香港金銀貿易場宣布，下年4月開始會開放無限額嘅準會員資格畀內地同海外企業，打破傳統。
 
-妹豬: 呢個真，最驚變咗得個吉得物無所用咋嘛！希望多啲平民show，唔好次次都咁貴啦。
+妹豬: 嘩，金市世一喎！咁係咪即係好多外資同鄉下啲大佬落嚟買金？
 
-哥哥: 第三單就好有緣分喇，93年喺香港渡輪出世嘅女仔，竟然同當年幫佢接生嘅男士重逢番，真係行咗個大運。「Full circle」呀呢個。
+哥哥: 最後一單，香港學生宿舍租金升得勁過倫敦同悉尼，年增長去到9%，睇嚟學生宿位個市真係供不應求。
 
-妹豬: 嘩！堅定流呀？咁橋嘅！呢啲情節真係拍戲都未必諗到出嚟，真係溫馨。
+妹豬: 吓？租貴到咁，讀書都要爭住交租，真係陰公豬。講完香港，國際有咩猛料？
 
-哥哥: 睇完香港新聞，望吓國際頭條。第一，美國軍方用行刑隊處決咗福特胡德基地槍擊案兇手，係自1961年嚟頭一次。
+哥哥: 國際方面：第一，艾辛科特話準備好組建以色列政府，隨時有機會取代內塔尼亞胡；第二，美軍承認荷姆茲海峽附近墜毀嘅戰機係「友軍開火」累事，好彩機師彈射逃生仲被無人船救返；第三，悉尼邦迪海灘啱啱過咗一周年紀念，幾千人聚集喺度過猶太光明節；第四，傳特朗普政府之前用咗3億美金嘅TikTok和解金去搞華盛頓嘅建築同舞廳項目；第五，蘋果據聞正密謀為AI代理整個專屬App Store，想將Siri升呢做全能AI chatbot。
 
-妹豬: 嘩... 咁激嘅？成幾十年冇試過喎。
+妹豬: 嘩，科技界真係癲！Siri如果真係變到咁勁，我部電話咪好似請咗個私家秘書？
 
-哥哥: 第二，巴基斯坦一單礦場襲擊，有八個人死咗，入面仲有三個係外國人。第三，美國白宮新發言人由米高華斯接任。
+哥哥: 無錯，時代係進步緊嘅。好啦，今日嘅新聞同天氣資訊差不多，多謝收睇。
 
-哥哥: 跟住到科創新聞。布魯克林一個藝術空間因為搞咗個科技公司嘅派對，俾人鬧到飛起仲要公開道歉。
-
-妹豬: 哦？搞個派對都咁大鑊？唔係掛！
-
-哥哥: 最後仲有，十年前摺咗嗰個極度無聊嘅「Yo」App居然宣佈返嚟喇！淨係得個「Yo」字傳嚟傳去嘅App，真係得啖笑。
-
-妹豬: 吓？「Yo」咗十年都仲有人玩？真係世界奇觀呀！好啦，時間差不多，我要去搵嘢食補充體力先喇。
-
-哥哥: 好，今日嘅《香港早晨》就到呢度。聽日同一時間再見啦，拜拜。
+妹豬: 收工去搵嘢食先，聽日見啦拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261206.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261206.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 11:15:57 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261207.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261207.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 11:28:18 +0800</pubDate>
     </item>
   </channel>
 </rss>

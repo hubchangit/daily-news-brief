@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:28:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:42:30 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Mon, 07 Dec 2026 11:28:18 +0800</pubDate>
+    <pubDate>Tue, 08 Dec 2026 15:42:30 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,35 +19,37 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/07)</title>
-      <description><![CDATA[妹豬: 嘩！今日又濕又熱，霉到呢！仲要肚餓到癲，唔係掛咁樣叫人返工？
+      <title>早晨！Deep Dive (12/08)</title>
+      <description><![CDATA[妹豬: 喂呀！今朝又濕又焗，個頭立到呢，搞到我個人勁暴躁！仲有呀，肚餓到癲咗，有無嘢食呀哥哥？
 
-哥哥: 早晨。今日2026年12月7號，天文台話潮濕偏南氣流正影響廣東沿岸，早晚有霧，日間炎熱有一兩陣驟雨。各位早晨，歡迎收睇《香港早晨》。
+哥哥: 早晨。根據天文台數據，潮濕偏南氣流正影響廣東沿岸，所以今日有幾陣驟雨，今晚仲有霧添。至於食嘢，陣間先啦，香港早晨要開播喇。
 
-哥哥: 入正題先。第一單，有退役警官警告，話無論用幾多無人機或者監控鏡頭，機械人永遠取代唔到人類嘅觸感，決定嘅法律同道德責任仲係要人去上身。
+哥哥: 好，入正題。第一單本地新聞，周凱旋基金會捐咗成1.5億蚊畀香港嘅大學，專門支持女性讀醫科研究生課程，真係大手筆。
 
-妹豬: 即係話AI幾醒都好，鑊就要人去背？真係陰功！
+妹豬: 嘩！1.5億蚊咁多？真係世一善長仁翁！女仔讀醫真係唔話得，撐起半邊天呀！
 
-哥哥: 第二單，香港金銀貿易場宣布，下年4月開始會開放無限額嘅準會員資格畀內地同海外企業，打破傳統。
+哥哥: 第二單，天文台話因為超強厄爾尼諾現象同埋東北季候風比較弱，今個冬天才同埋春季會比平時明顯暖啲同濕啲，唔係講笑，大家要注意保暖防潮。
 
-妹豬: 嘩，金市世一喎！咁係咪即係好多外資同鄉下啲大佬落嚟買金？
+妹豬: 吓？冬天唔凍仲要咁濕？咪即係好似開左成日蒸氣浴？唔係掛...
 
-哥哥: 最後一單，香港學生宿舍租金升得勁過倫敦同悉尼，年增長去到9%，睇嚟學生宿位個市真係供不應求。
+哥哥: 第三單，昨日香港南部水域有私人船隻撞到礁石入水，好彩救援人員迅速趕到，將4個人吊運送院治理，目前全部平安。
 
-妹豬: 吓？租貴到咁，讀書都要爭住交租，真係陰公豬。講完香港，國際有咩猛料？
+妹豬: 真係大步檻過！出海玩真係要小心啲先得㗎。
 
-哥哥: 國際方面：第一，艾辛科特話準備好組建以色列政府，隨時有機會取代內塔尼亞胡；第二，美軍承認荷姆茲海峽附近墜毀嘅戰機係「友軍開火」累事，好彩機師彈射逃生仲被無人船救返；第三，悉尼邦迪海灘啱啱過咗一周年紀念，幾千人聚集喺度過猶太光明節；第四，傳特朗普政府之前用咗3億美金嘅TikTok和解金去搞華盛頓嘅建築同舞廳項目；第五，蘋果據聞正密謀為AI代理整個專屬App Store，想將Siri升呢做全能AI chatbot。
+哥哥: 跟住睇睇全球同科技焦點。敘利亞前政權倒台兩年後，好多民眾話依家生活仲難過，希望變咗失望；美國政府如果喺12月11日預算死線前傾唔掂數，五角大樓準備撤走歐洲美軍同停援烏克蘭；Nvidia首席律師喺國會爆料，披露咗關於黃仁勳緋聞嘅內幕，認真震撼。
 
-妹豬: 嘩，科技界真係癲！Siri如果真係變到咁勁，我部電話咪好似請咗個私家秘書？
+妹豬: 嘩，國際新聞真係高潮迭起，好似做戲咁精彩！
 
-哥哥: 無錯，時代係進步緊嘅。好啦，今日嘅新聞同天氣資訊差不多，多謝收睇。
+哥哥: 科技方面，Lego開始出貨3D打印零件喇，仲整到好似識行嘅時鐘齒輪咁，真係工業界大突破。至於 Acer同Best Buy之前搞錯咗嗰個1,300蚊美金嘅遊戲手提機平價，證實係美麗嘅誤會，冇咁大隻蛤乸隨街跳。
 
-妹豬: 收工去搵嘢食先，聽日見啦拜拜！
+妹豬: 唉，平嘢果然冇好，我都係去食個豐富早餐算喇！哥哥快啲收工啦！
+
+哥哥: 好啦，今日香港早晨到此為止。聽日同一時間，再見。
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261207.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261207.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 11:28:18 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261208.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261208.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 15:42:30 +0800</pubDate>
     </item>
   </channel>
 </rss>

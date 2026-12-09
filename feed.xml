@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:42:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:45:04 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Tue, 08 Dec 2026 15:42:30 +0800</pubDate>
+    <pubDate>Wed, 09 Dec 2026 14:45:04 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,37 +19,35 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/08)</title>
-      <description><![CDATA[妹豬: 喂呀！今朝又濕又焗，個頭立到呢，搞到我個人勁暴躁！仲有呀，肚餓到癲咗，有無嘢食呀哥哥？
+      <title>早晨！Deep Dive (12/09)</title>
+      <description><![CDATA[妹豬: 嘩！外面咁鬼濕凍嘅，搞到我肚餓想食番個熱辣辣嘅出前一丁呀！
 
-哥哥: 早晨。根據天文台數據，潮濕偏南氣流正影響廣東沿岸，所以今日有幾陣驟雨，今晚仲有霧添。至於食嘢，陣間先啦，香港早晨要開播喇。
+哥哥: 早晨。今日係2026年12月9號，天文台話有一道冷鋒正橫過廣東沿岸，今早大嶼山仲錄得超過100毫米雨量添，下午開始仲會顯著較涼，你陣間記得加件衫啦。
 
-哥哥: 好，入正題。第一單本地新聞，周凱旋基金會捐咗成1.5億蚊畀香港嘅大學，專門支持女性讀醫科研究生課程，真係大手筆。
+哥哥: 入正題，講下今日嘅本地新聞。第一單，國泰航空嘅自助check-in同行李寄艙系統喺香港同成田機場突然大故障，搞到好多旅客大排長龍，真係去旅行最怕呢啲呀。
 
-妹豬: 嘩！1.5億蚊咁多？真係世一善長仁翁！女仔讀醫真係唔話得，撐起半邊天呀！
+妹豬: 唔係掛！好彩我今日冇飛咋，如果唔係真係喊都無謂，世一災難呀！
 
-哥哥: 第二單，天文台話因為超強厄爾尼諾現象同埋東北季候風比較弱，今個冬天才同埋春季會比平時明顯暖啲同濕啲，唔係講笑，大家要注意保暖防潮。
+哥哥: 第二單，政府噚日先批咗巴士加價最多成9%，今日就話要同巴士公司傾下點樣開源節流搵新收入來源，睇嚟大家荷包又要出血喇。
 
-妹豬: 吓？冬天唔凍仲要咁濕？咪即係好似開左成日蒸氣浴？唔係掛...
+妹豬: 下？又加價？真係癲㗎喎！
 
-哥哥: 第三單，昨日香港南部水域有私人船隻撞到礁石入水，好彩救援人員迅速趕到，將4個人吊運送院治理，目前全部平安。
+哥哥: 第三單好消息嚟嘅，政府宣佈將電費補貼計劃嘅未用完結餘，過期日延長多兩年，叫做幫市民慳番少少皮。
 
-妹豬: 真係大步檻過！出海玩真係要小心啲先得㗎。
+妹豬: 呢個真係叫做不幸中嘅大幸喇！咁國際新聞又講咩呀哥哥？
 
-哥哥: 跟住睇睇全球同科技焦點。敘利亞前政權倒台兩年後，好多民眾話依家生活仲難過，希望變咗失望；美國政府如果喺12月11日預算死線前傾唔掂數，五角大樓準備撤走歐洲美軍同停援烏克蘭；Nvidia首席律師喺國會爆料，披露咗關於黃仁勳緋聞嘅內幕，認真震撼。
+哥哥: 全球焦點：第一，微軟總裁話世界唔好等到發生真正嘅災難先嚟重視AI安全，警告大家依家係同時間競賽。第二，德國極右翼政黨歷史性喺一個州份執政，總理話呢個係沉重嘅轉折點。第三，新加坡一間叫Megaspeed嘅公司高層被控違法走私價值幾十億嘅Nvidia晶片去中國。第四，Skydance嘅Co-CEO話合併後嘅新公司規模有潛力拍得住YouTube。第五，Anthropic禁止佢嘅AI模型Claude去參與可能破解網絡加密技術嘅網絡安全研究。
 
-妹豬: 嘩，國際新聞真係高潮迭起，好似做戲咁精彩！
+妹豬: AI真係越嚟越犀利，連黑客技術都想學埋咁話？
 
-哥哥: 科技方面，Lego開始出貨3D打印零件喇，仲整到好似識行嘅時鐘齒輪咁，真係工業界大突破。至於 Acer同Best Buy之前搞錯咗嗰個1,300蚊美金嘅遊戲手提機平價，證實係美麗嘅誤會，冇咁大隻蛤乸隨街跳。
+哥哥: 無錯，科技發展真係要小心控制。好啦，今日嘅香港早晨差不多到嘞。
 
-妹豬: 唉，平嘢果然冇好，我都係去食個豐富早餐算喇！哥哥快啲收工啦！
-
-哥哥: 好啦，今日香港早晨到此為止。聽日同一時間，再見。
+妹豬: 夠鐘去搵嘢食咯！聽日同一時間再見啦，拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261208.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261208.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Tue, 08 Dec 2026 15:42:30 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261209.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261209.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 14:45:04 +0800</pubDate>
     </item>
   </channel>
 </rss>

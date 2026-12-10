@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:45:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:24:09 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Wed, 09 Dec 2026 14:45:04 +0800</pubDate>
+    <pubDate>Thu, 10 Dec 2026 18:24:09 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,35 +19,37 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/09)</title>
-      <description><![CDATA[妹豬: 嘩！外面咁鬼濕凍嘅，搞到我肚餓想食番個熱辣辣嘅出前一丁呀！
+      <title>早晨！Deep Dive (12/10)</title>
+      <description><![CDATA[妹豬: 嘩！凍到癲咗！又話話有雨又有雷暴，搞到我個頭亂過馬路呀陰功！
 
-哥哥: 早晨。今日係2026年12月9號，天文台話有一道冷鋒正橫過廣東沿岸，今早大嶼山仲錄得超過100毫米雨量添，下午開始仲會顯著較涼，你陣間記得加件衫啦。
+哥哥: 早晨。天文台話東北季候風正影響華南，今晚開始雨勢會漸轉頻密，明日市區氣溫介乎16至20度，出門口記得帶遮同埋穿多件衫喇。
 
-哥哥: 入正題，講下今日嘅本地新聞。第一單，國泰航空嘅自助check-in同行李寄艙系統喺香港同成田機場突然大故障，搞到好多旅客大排長龍，真係去旅行最怕呢啲呀。
+哥哥: 睇返今日嘅本地重點新聞。第一單，政府宣布下學年將大學研究撥款大升12%，去到超過28億港紙，真係重本投資科研呀。
 
-妹豬: 唔係掛！好彩我今日冇飛咋，如果唔係真係喊都無謂，世一災難呀！
+妹豬: 吓？咁世一囉！希望多啲資助啦，唔係啲學生哥好慘架嘛。
 
-哥哥: 第二單，政府噚日先批咗巴士加價最多成9%，今日就話要同巴士公司傾下點樣開源節流搵新收入來源，睇嚟大家荷包又要出血喇。
+哥哥: 第二單，港大領導嘅一項全球大型研究發現，孕婦食抗抑鬱藥對小朋友患自閉症同ADHD嘅風險其實好低，大家唔使咁驚。
 
-妹豬: 下？又加價？真係癲㗎喎！
+妹豬: 哦... 咁即係食咗都唔使自己嚇自己，科學數據最實際！
 
-哥哥: 第三單好消息嚟嘅，政府宣佈將電費補貼計劃嘅未用完結餘，過期日延長多兩年，叫做幫市民慳番少少皮。
+哥哥: 第三單，警方拉咗8個人，破獲咗一個成2本地萬蚊嘅遠端卡欺詐同埋洗黑錢集團。
 
-妹豬: 呢個真係叫做不幸中嘅大幸喇！咁國際新聞又講咩呀哥哥？
+妹豬: 真係防不勝防呀！陣間碌卡真係要睇清楚先得。去睇下國際新聞有咩料到？
 
-哥哥: 全球焦點：第一，微軟總裁話世界唔好等到發生真正嘅災難先嚟重視AI安全，警告大家依家係同時間競賽。第二，德國極右翼政黨歷史性喺一個州份執政，總理話呢個係沉重嘅轉折點。第三，新加坡一間叫Megaspeed嘅公司高層被控違法走私價值幾十億嘅Nvidia晶片去中國。第四，Skydance嘅Co-CEO話合併後嘅新公司規模有潛力拍得住YouTube。第五，Anthropic禁止佢嘅AI模型Claude去參與可能破解網絡加密技術嘅網絡安全研究。
+哥哥: 國際方面：第一，以色列國會預計會通過新政府，艾森科特會取代內塔尼亞胡做總理。第二，超級聖嬰現象越嚟越勁，專家質疑同氣候變化有關。第三，Nvidia因為懷疑中國間諜醜聞，將CEO黃仁勳嘅人工劈到得返1蚊美金，仲警告可能要罰錢。
 
-妹豬: AI真係越嚟越犀利，連黑客技術都想學埋咁話？
+妹豬: 嘩！人工得返1蚊？咁陰功？不如嚟我度打工啦！
 
-哥哥: 無錯，科技發展真係要小心控制。好啦，今日嘅香港早晨差不多到嘞。
+哥哥: 科技方面，Nvidia終於推出咗Reflex 2技術，可以降低所有GeForce RTX GPU嘅延遲，打機迷一定最開心。仲有Baseus出咗個太陽能車Cam，泊車監控兩星期都冇問題。
 
-妹豬: 夠鐘去搵嘢食咯！聽日同一時間再見啦，拜拜！
+妹豬: 聽落幾正喎！好啦，時間差不多，我要去食個熱辣辣嘅豐富早餐醫肚先喇！
+
+哥哥: 食完記得返嚟聽節目。各位聽眾，聽日見！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261209.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261209.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 14:45:04 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261210.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261210.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 18:24:09 +0800</pubDate>
     </item>
   </channel>
 </rss>

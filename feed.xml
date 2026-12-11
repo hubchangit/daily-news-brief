@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:24:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:36:13 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Thu, 10 Dec 2026 18:24:09 +0800</pubDate>
+    <pubDate>Fri, 11 Dec 2026 19:36:13 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,37 +19,47 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/10)</title>
-      <description><![CDATA[妹豬: 嘩！凍到癲咗！又話話有雨又有雷暴，搞到我個頭亂過馬路呀陰功！
+      <title>早晨！Deep Dive (12/11)</title>
+      <description><![CDATA[妹豬: 喂呀！凍冰冰仲要落雨，搞到我肚餓想食即食麵添，早晨呀哥哥！
 
-哥哥: 早晨。天文台話東北季候風正影響華南，今晚開始雨勢會漸轉頻密，明日市區氣溫介乎16至20度，出門口記得帶遮同埋穿多件衫喇。
+哥哥: 早晨呀妹豬。天文台話今日大致多雲，有一兩陣雨，最低氣溫得19度咋，陣間返工記得帶遮同埋著多件衫喇。又係時候睇下今日有咩重點新聞。
 
-哥哥: 睇返今日嘅本地重點新聞。第一單，政府宣布下學年將大學研究撥款大升12%，去到超過28億港紙，真係重本投資科研呀。
+哥哥: 第一樣要講本地新聞，瑪麗醫院早排發生咗Lifts升降機風波之後，終於宣布喺出年1月開始，分階段將啲臨床服務搬去新座喇。
 
-妹豬: 吓？咁世一囉！希望多啲資助啦，唔係啲學生哥好慘架嘛。
+妹豬: 吓？唔係掛！去新座咁大件事，希望順順利利啦，陣間搭𨋢都驚驚哋呀！
 
-哥哥: 第二單，港大領導嘅一項全球大型研究發現，孕婦食抗抑鬱藥對小朋友患自閉症同ADHD嘅風險其實好低，大家唔使咁驚。
+哥哥: 第二單，海關同衛生署喺旺角搞左個美容院突擊搜查，竟然搜到超過250支懷疑未經註冊嘅藥物同埋第1部毒藥，真係得人驚。
 
-妹豬: 哦... 咁即係食咗都唔使自己嚇自己，科學數據最實際！
+妹豬: 真係癲架喎！去美容院扮靚啫，點知隨時搞到爛面甚至中毒，啲人真係為錢咩都做得出，世一黑店呀！
 
-哥哥: 第三單，警方拉咗8個人，破獲咗一個成2本地萬蚊嘅遠端卡欺詐同埋洗黑錢集團。
+哥哥: 第三單本地新聞，有調查話依家啲打工仔愈嚟愈多做門診微創手術，搞到公司醫療保險嘅住院索償多咗，企業都要重新諗下點樣應付呢筆醫療開支。
 
-妹豬: 真係防不勝防呀！陣間碌卡真係要睇清楚先得。去睇下國際新聞有咩料到？
+妹豬: 唉，依家啲保險又貴又多嘢唔包，打工仔真係病都病唔起呀。
 
-哥哥: 國際方面：第一，以色列國會預計會通過新政府，艾森科特會取代內塔尼亞胡做總理。第二，超級聖嬰現象越嚟越勁，專家質疑同氣候變化有關。第三，Nvidia因為懷疑中國間諜醜聞，將CEO黃仁勳嘅人工劈到得返1蚊美金，仲警告可能要罰錢。
+哥哥: 睇完本地，轉頭望下國際新聞。第一，美國總統邀請咗以色列新任總理艾森科特訪問白宮，而納坦雅胡就話會誓死抗爭到底。
 
-妹豬: 嘩！人工得返1蚊？咁陰功？不如嚟我度打工啦！
+妹豬: 呢個前軍事參謀長組咗以色列史上最多元嘅聯合政府嚟換走納坦雅胡，唔知中東局勢會唔會好轉呢？
 
-哥哥: 科技方面，Nvidia終於推出咗Reflex 2技術，可以降低所有GeForce RTX GPU嘅延遲，打機迷一定最開心。仲有Baseus出咗個太陽能車Cam，泊車監控兩星期都冇問題。
+哥哥: 第二，艾森科特上台之後，政局大洗牌，外界都好關注對地區和平嘅影響。第三，孟加拉同印度嘅水資源條約就快到期，但係依家仲未傾掂數，孟加拉仲鬧印度拖延談判添。
 
-妹豬: 聽落幾正喎！好啦，時間差不多，我要去食個熱辣辣嘅豐富早餐醫肚先喇！
+妹豬: 爭水源真係大件事，隨時摩擦升級架！
 
-哥哥: 食完記得返嚟聽節目。各位聽眾，聽日見！
+哥哥: 第四同第五，就係全球各地嘅政經動態，國際局勢依然係千變萬化。跟住落嚟睇下科技界有咩新搞作。
+
+妹豬: 科技新聞又有咩爆料呀哥哥？快啲講黎聽下！
+
+哥哥: 之前車庫門控制器大廠Chamberlain話自己擁有用戶數據嘅永久使用權，辣㷫咗勁多網民。好在佢哋嘈完之後，星期五終於死死氣跪低，話決定唔要用戶啲數據喇。
+
+妹豬: 呢啲真係民意難犯呀！科技公司想私自拎人哋啲資料，梗係俾人鬧到飛起啦！仲有一單喺遊戲大獎入面，開發商拎咗獎竟然喺台上大叫『Free Palestine』同埋罷買Xbox，認真夠膽色。
+
+哥哥: 冇錯，科技界同遊戲界都好多花生食。好啦，新聞差不多係咁，夠鐘要交咪。妹豬你快啲去食個熱辣辣嘅早餐暖下個肚先啦。
+
+妹豬: 好呀！我去食個飽先！聽日香港早晨再見啦各位，拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261210.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261210.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 18:24:09 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261211.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261211.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Fri, 11 Dec 2026 19:36:13 +0800</pubDate>
     </item>
   </channel>
 </rss>

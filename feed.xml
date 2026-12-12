@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:36:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:53:00 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Fri, 11 Dec 2026 19:36:13 +0800</pubDate>
+    <pubDate>Sat, 12 Dec 2026 19:53:00 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,47 +19,37 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/11)</title>
-      <description><![CDATA[妹豬: 喂呀！凍冰冰仲要落雨，搞到我肚餓想食即食麵添，早晨呀哥哥！
+      <title>早晨！Deep Dive (12/12)</title>
+      <description><![CDATA[妹豬: 喂呀哥哥！外面又濕又立糯，搞到我個人勁眼訓又肚餓，唔係掛！
 
-哥哥: 早晨呀妹豬。天文台話今日大致多雲，有一兩陣雨，最低氣溫得19度咋，陣間返工記得帶遮同埋著多件衫喇。又係時候睇下今日有咩重點新聞。
+哥哥: 早晨。今日2026年12月12號，天文台話有一股清勁至強風程度嘅偏東氣流影響緊廣東沿岸，大致多雲有幾陣驟雨，氣溫喺21至23度左右，大家出門口記得帶遮啦。
 
-哥哥: 第一樣要講本地新聞，瑪麗醫院早排發生咗Lifts升降機風波之後，終於宣布喺出年1月開始，分階段將啲臨床服務搬去新座喇。
+哥哥: 入正題先。第一單，教育局局長話要大力打擊假學歷同埋啲無牌中介嘅虛假宣傳，大家真係要小心啲呀。
 
-妹豬: 吓？唔係掛！去新座咁大件事，希望順順利利啦，陣間搭𨋢都驚驚哋呀！
+妹豬: 下？買返嚟嘅學歷都得？真係癲咗！陣間見工咪個個都變咗博士？
 
-哥哥: 第二單，海關同衛生署喺旺角搞左個美容院突擊搜查，竟然搜到超過250支懷疑未經註冊嘅藥物同埋第1部毒藥，真係得人驚。
+哥哥: 第二單，家品零售商實惠Pricerite遭到黑客入侵，洩漏咗超過一百三十萬名會員嘅資料，大家要留意自己嘅帳戶安全喇。
 
-妹豬: 真係癲架喎！去美容院扮靚啫，點知隨時搞到爛面甚至中毒，啲人真係為錢咩都做得出，世一黑店呀！
+妹豬: 咩話？百幾萬人咁大鑊！我啲分仲喺度架嘛？
 
-哥哥: 第三單本地新聞，有調查話依家啲打工仔愈嚟愈多做門診微創手術，搞到公司醫療保險嘅住院索償多咗，企業都要重新諗下點樣應付呢筆醫療開支。
+哥哥: 第三單，土瓜灣嗰邊有工廠搞開倉清貨，賣好多舊香港嘅霓虹燈、復古茶壺同埋潛水頭盔造型冰桶，吸引咗勁多後生仔去打卡同尋寶。
 
-妹豬: 唉，依家啲保險又貴又多嘢唔包，打工仔真係病都病唔起呀。
+妹豬: 嘩！呢啲懷舊嘢真係世一，好似返咗去以前咁浪漫呀！
 
-哥哥: 睇完本地，轉頭望下國際新聞。第一，美國總統邀請咗以色列新任總理艾森科特訪問白宮，而納坦雅胡就話會誓死抗爭到底。
+哥哥: 跟住睇下國際新聞。塞爾維亞一間炸藥廠發生咗大爆炸，造成多人死傷，當地官員話呢次係一場災難；美國密爾沃基清真寺發生針對穆斯林嘅襲擊，造成一人死亡；加沙嘅醫生成功喺空襲中救出一位不幸身亡媽媽肚入面嘅初生嬰兒。
 
-妹豬: 呢個前軍事參謀長組咗以色列史上最多元嘅聯合政府嚟換走納坦雅胡，唔知中東局勢會唔會好轉呢？
+哥哥: 科技方面，Google嘅SynthID Detector依家可以check到C2PA嘅metadata喇，用嚟幫手捉住啲AI整出嚟或者執過嘅相同片，睇下真偽更方便。
 
-哥哥: 第二，艾森科特上台之後，政局大洗牌，外界都好關注對地區和平嘅影響。第三，孟加拉同印度嘅水資源條約就快到期，但係依家仲未傾掂數，孟加拉仲鬧印度拖延談判添。
+妹豬: 哦！即係以後啲AI相好難呃到人喇！
 
-妹豬: 爭水源真係大件事，隨時摩擦升級架！
+哥哥: 冇錯。今日嘅《香港早晨》差不多到呢度，聽日同一時間再見。
 
-哥哥: 第四同第五，就係全球各地嘅政經動態，國際局勢依然係千變萬化。跟住落嚟睇下科技界有咩新搞作。
-
-妹豬: 科技新聞又有咩爆料呀哥哥？快啲講黎聽下！
-
-哥哥: 之前車庫門控制器大廠Chamberlain話自己擁有用戶數據嘅永久使用權，辣㷫咗勁多網民。好在佢哋嘈完之後，星期五終於死死氣跪低，話決定唔要用戶啲數據喇。
-
-妹豬: 呢啲真係民意難犯呀！科技公司想私自拎人哋啲資料，梗係俾人鬧到飛起啦！仲有一單喺遊戲大獎入面，開發商拎咗獎竟然喺台上大叫『Free Palestine』同埋罷買Xbox，認真夠膽色。
-
-哥哥: 冇錯，科技界同遊戲界都好多花生食。好啦，新聞差不多係咁，夠鐘要交咪。妹豬你快啲去食個熱辣辣嘅早餐暖下個肚先啦。
-
-妹豬: 好呀！我去食個飽先！聽日香港早晨再見啦各位，拜拜！
+妹豬: 拜拜啦！我要去搵嘢食咯！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261211.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261211.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 19:36:13 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261212.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261212.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sat, 12 Dec 2026 19:53:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

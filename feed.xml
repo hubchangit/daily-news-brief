@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:41:30 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Sat, 12 Dec 2026 19:53:00 +0800</pubDate>
+    <pubDate>Sun, 13 Dec 2026 17:41:30 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,37 +19,41 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/12)</title>
-      <description><![CDATA[妹豬: 喂呀哥哥！外面又濕又立糯，搞到我個人勁眼訓又肚餓，唔係掛！
+      <title>早晨！Deep Dive (12/13)</title>
+      <description><![CDATA[妹豬: 嘩！凍冰冰呀！餓到我癲咗，唔係掛，仲要咁早起身做節目！
 
-哥哥: 早晨。今日2026年12月12號，天文台話有一股清勁至強風程度嘅偏東氣流影響緊廣東沿岸，大致多雲有幾陣驟雨，氣溫喺21至23度左右，大家出門口記得帶遮啦。
+哥哥: 早晨呀妹豬。今日2026年12月13号，天文台話東北季候風已經殺到嚟，明早市區得返18度咋，新界仲清涼，陣間記得食多個包暖下個肚先。
 
-哥哥: 入正題先。第一單，教育局局長話要大力打擊假學歷同埋啲無牌中介嘅虛假宣傳，大家真係要小心啲呀。
+哥哥: 入正題先。第一單，有大學學位爭議，討論緊學位會唔會同畢業後嘅操守掛鈎，唔通讀完書做錯事要收返個Degree？
 
-妹豬: 下？買返嚟嘅學歷都得？真係癲咗！陣間見工咪個個都變咗博士？
+妹豬: 吓？讀書嗰陣辛苦到嘔血，畢業之後如果行差踏步就要冇咗個銜頭，咁咪大單囉！
 
-哥哥: 第二單，家品零售商實惠Pricerite遭到黑客入侵，洩漏咗超過一百三十萬名會員嘅資料，大家要留意自己嘅帳戶安全喇。
+哥哥: 第二單就開心好多，香港聖誕燈飾已經全面亮燈喇！由中環、銅鑼灣到尖沙咀，仲有成22米高嘅聖誕樹同雪球，勁有節日氣氛。
 
-妹豬: 咩話？百幾萬人咁大鑊！我啲分仲喺度架嘛？
+妹豬: 真係世一呀！最啱我呢啲打卡王去影相食聖誕大餐！
 
-哥哥: 第三單，土瓜灣嗰邊有工廠搞開倉清貨，賣好多舊香港嘅霓虹燈、復古茶壺同埋潛水頭盔造型冰桶，吸引咗勁多後生仔去打卡同尋寶。
+哥哥: 第三單，政府部門開始準備應對AI網絡安全威脅，研究緊引入「後量子密碼學」嚟保護加密資產。
 
-妹豬: 嘩！呢啲懷舊嘢真係世一，好似返咗去以前咁浪漫呀！
+妹豬: 聽落好高科技咁喎，即係陣間AI會唔會發癲入侵我部電話？
 
-哥哥: 跟住睇下國際新聞。塞爾維亞一間炸藥廠發生咗大爆炸，造成多人死傷，當地官員話呢次係一場災難；美國密爾沃基清真寺發生針對穆斯林嘅襲擊，造成一人死亡；加沙嘅醫生成功喺空襲中救出一位不幸身亡媽媽肚入面嘅初生嬰兒。
+哥哥: 全球新聞方面，有五單要快手講講：第一，塞爾維亞爆炸案之後，好多志願者送床褥同食物畀疏散嘅災民；
 
-哥哥: 科技方面，Google嘅SynthID Detector依家可以check到C2PA嘅metadata喇，用嚟幫手捉住啲AI整出嚟或者執過嘅相同片，睇下真偽更方便。
+哥哥: 第二，當地宣佈咗三日全國哀悼，好多生還者話係喺驚恐同尖叫聲中醒返；
 
-妹豬: 哦！即係以後啲AI相好難呃到人喇！
+哥哥: 第三，美國全過有超過84個城市、過百場集會，悼念被殺害嘅香港廚師梁傑才，要求討回公道；
 
-哥哥: 冇錯。今日嘅《香港早晨》差不多到呢度，聽日同一時間再見。
+哥哥: 第四，國際社會關注各地嘅人道救援進展；第五，全球多地氣溫亦都隨住寒潮急降。
 
-妹豬: 拜拜啦！我要去搵嘢食咯！
+哥哥: 嚟到科技界，安全研究員發現咗個搞笑又實用嘅方法，竟然可以用「打機」嚟引開負責搞破壞嘅AI黑客程式，搞到佢哋掛住玩遊戲而停咗手。
+
+妹豬: 真係犀利，原來打機都可以救世界，我都去打陣機先！
+
+哥哥: 好啦，今日嘅香港早晨差不多到嘞，各位聽眾出門口記得著多件衫。聽日見！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261212.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261212.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Sat, 12 Dec 2026 19:53:00 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261213.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261213.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 17:41:30 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:05:25 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Mon, 14 Dec 2026 18:01:07 +0800</pubDate>
+    <pubDate>Wed, 16 Dec 2026 00:05:25 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,39 +19,43 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/14)</title>
-      <description><![CDATA[妹豬: 喂呀哥哥！今日凍凍地又乾爭爭，搞到我肚餓想食即食麵添呀！唔係掛，呢個天氣真係癲㗎喎！
+      <title>早晨！Deep Dive (12/16)</title>
+      <description><![CDATA[妹豬: 嘩！凍冰冰又落雨，搞到我肚餓到癲咗，好想食個熱辣辣嘅沙爹牛肉麵呀！
 
-哥哥: 早晨呀妹豬。天文台話今日乾燥嘅東北季候風會轉埋清勁至強風，聽日仲會漸轉多雲添，食完即食麵記得飲多兩杯水喇。歡迎收睇今日嘅《香港早晨》。
+哥哥: 早晨呀咁多位。今日係2026年12月16日，天文台話東北季候風正影響廣東沿岸，早晚真係好清涼，大家出門口記得著多件衫。
 
-哥哥: 入正題先。頭先本地新聞講到，有個退休物業顧問涉嫌行賄成二百一萬蚊，企圖造馬去搞維修標書，結果罪名成立呀。
+哥哥: 入正題先，今日香港有幾單好重要嘅新聞。第一單，紅十字會發出咗嚴重警告，話我哋香港嘅血庫依家跌到得返四日存量咋，特別係後生仔捐血嘅人數大跌，加上人口老化，情況真係好嚴峻㗎喇。
 
-妹豬: 嘩！二百幾萬咁大貪？依家啲維修工程真係油水多到嚇死人，世一呀真係！
+妹豬: 下？唔係掛？得返四日咁少？平時成日叫人捐血都冇人理，咁大鑊！大家真係要去救救血庫先得喇！
 
-哥哥: 呢啲叫法網恢恢啫。另外，香港依家開始用AI嚟幫手做基因測試喇，專門幫嗰啲高風險嘅準父母去篩查隱性遺傳病，咁樣就快手好多。
+哥哥: 冇錯，真係要呼籲大家行多一步。第二單新聞，法庭判咗一個水警差人坐監六個月，因為佢喺屋企不斷虐待同埋襲擊屋企嘅家傭，總共涉及十二項襲擊罪。
 
-妹豬: AI真係識好多嘢喎！咁樣幫到人就真係功德無量啦。不過頭先仲有一單好得人驚，話有工廈大火仲有爆炸添嘛？
+妹豬: 暴力真係絕對唔啱！身為執法人員仲知法犯法，真係抵佢死啦！
 
-哥哥: 無錯，尋日有工業大廈發生爆炸同火警，有兩位女士被救出嚟嘅時候已經昏迷，總共有三個人送咗去醫院，希望佢哋平平安安啦。
+哥哥: 第三單係開心啲嘅，政府同埋旅遊發展局宣佈，我哋香港將會用機械人跳舞表演嚟迎接2027年，仲有史上最長、足足十五分鐘嘅煙花倒數匯演添！
 
-哥哥: 睇完本地，轉頭望下國際新聞。第一，中國甘肅發生咗地震，造成61人死亡，救援人員喺咁凍嘅天氣下面仲爭分奪秒搵緊生還者。
+妹豬: 嘩！機械人跳舞加埋十五分鐘煙花，一定世一啦！到時我一定要去維港打卡先得！
 
-妹豬: 陰功呀...咁凍仲要地震，真係好慘。仲有其他新聞呀拿？
+哥哥: 聽完香港，我哋睇下國際新聞。第一，俄烏戰爭有新進展，普京喺G20峰會發言之後，美國總統特朗普就話「一個巴掌拍唔響」，要雙方一齊努力先可以停戰。
 
-哥哥: 第二，英國首相表示如果同俄羅斯總統普京開G20視像會議，一定會叫佢即刻停火。第三，印度西孟加拉邦有個煤礦發生爆炸，最少四十個工人困咗喺地底，依家全力搜救緊。
+哥哥: 第二，特朗普同習近平今年第四次會面，依家正喺度傾緊好多關鍵嘅外交同經貿議題。
 
-哥哥: 最後睇埋科創消息。法國電子音樂組合Justice竟然幫遊戲界巨作《GTA VI》作咗勁多音樂，分分鐘多過佢哋之前出過嘅大碟總和呀！
+哥哥: 第三，俄羅斯同烏克蘭喺白俄羅斯進行咗戰爭以來最大規模嘅戰俘交換。
 
-妹豬: 真係堅呀！打機都有靚歌聽，電玩迷真係有福嘞！
+哥哥: 第四，美國有關於氣候同國際組織嘅最新外交動向。
 
-哥哥: 好啦，今日嘅《香港早晨》差不多到呢度。
+哥哥: 第五，歐洲同中東嘅地緣政治局勢依然緊張。
 
-妹豬: 各位記得着多件衫保暖喇！聽日見啦，拜拜！
+哥哥: 科技方面，講下個Browser（瀏覽器）。有一間叫做The Browser Company嘅團隊，呢幾年一直整緊一個叫Dia嘅AI瀏覽器，最近佢哋決定全力主攻「分屏」功能，誓要改變大家上網嘅習慣。
+
+妹豬: 聽落好似好智能咁喎，唔知開十幾個分頁會唔會一樣咁順呢？不過今日時間差唔多啦。
+
+哥哥: 冇錯，今日嘅《香港早晨》到此為止。聽日朝早七點半，我哋準時再見！拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261214.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261214.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 18:01:07 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261216.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261216.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 00:05:25 +0800</pubDate>
     </item>
   </channel>
 </rss>

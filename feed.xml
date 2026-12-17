@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:53:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:24:00 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Wed, 16 Dec 2026 17:53:28 +0800</pubDate>
+    <pubDate>Thu, 17 Dec 2026 10:24:00 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,47 +19,41 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/16)</title>
-      <description><![CDATA[妹豬: 喂呀！凍冰冰搞到我肚餓想食即食麵，今朝凍到癲咗！
+      <title>早晨！Deep Dive (12/17)</title>
+      <description><![CDATA[妹豬: 嘩！凍冰冰又多雲，搞到人勁肚餓呀！唔係掛，又話有幾陣雨，真係世一級嘅潮濕呀！
 
-哥哥: 早晨。天文台話今日東北季候風影響，市區最低跌到17度，仲要大致多雲有一兩陣雨，你陣間記得加件衫喇。
+哥哥: 早晨。今日係2026年12月17號，天文台話東北季候風正影響廣東沿岸，今日大致多雲，今晚有一兩陣微雨，大家出門記得帶遮喇。歡迎收睇香港早晨。
 
-哥哥: 好，入正題先。第一單，機場管理局嘅Yacht Bay大型項目吸引咗全球關注，收到嚟自14個國家超過40份意向書，認真誇張。
+哥哥: 今日本地焦點新聞第一單，係關於私隱條例嘅。有香港公司警告話，如果政府落實要求喺48小時之內通報資料外洩，仲要罰款去到8化（8百萬）港元，真係會造成唔少壓力同負擔喎。
 
-妹豬: 嘩，百億項目咁巴閉！唔係掛，咁多海外財團爭住玩遊艇灣？
+妹豬: 吓！48小時咁快？仲要罰咁多錢，咪大件事？如果公司唔小心真係會玩完㗎喎！
 
-哥哥: 第二單本地新聞，前馬術教練藏毒罪成，喺區域法院被判入獄九個月，佢之前已經喺度還押咗成年幾喇。
+哥哥: 無錯，所以企業依家都好關注點樣去提升數據安全。第二單新聞講到港鐵。黃大仙站嘅月台範圍竟然有煙冒出嚟，搞到港鐵要即刻派人調查，好彩警察同相關人員都迅速處理咗。
 
-妹豬: 真係法網恢恢，做錯事就要找數架啦！
+妹豬: 真係嚇死人咩！搭地鐵最驚呢啲突發嘢。咁第三單呢？
 
-哥哥: 第三單，政府收緊表現欠佳公務員嘅機制三年以來，已經有五個公務員被逼令退休。
+哥哥: 第三單幾搞笑，民政及青年事務局長麥美娟就畀AI整蠱咗喇。網上流傳一張佢自己一個食飯嘅AI合成相，搞到佢要親自出嚟澄清話「我唔飲凍奶茶㗎」，提醒大家小心啲假相呀。
 
-妹豬: 做嘢唔掂真係會叮走，呢個效率世一呀！講完香港，國際又點呀哥哥？
+妹豬: 真係癲㗎喎！依家啲AI真係亂嚟，連官員都夠膽搞，大家真係要擦亮雙眼唔好畀人騙喇！講完香港，國際嗰邊又有咩世界大事呀哥哥？
 
-哥哥: 國際方面，有五大重點。第一，特朗普喺G20峰會閉幕時話普京想傾掂數，但澤連斯基就唔係咁諗。
+哥哥: 國際方面，首先係聯合國話有四名尼泊爾維和人員，喺敘利亞南部因為以色列嘅炮火「不小心」擊中咗聯合國據點而不幸殉職。
 
-哥哥: 第二，今次G20峰會暴露咗美國同盟友喺俄烏問題上嘅分歧。
+妹豬: 真係慘，維持和平都咁危險嘅...
 
-哥哥: 第三，俄羅斯同烏克蘭喺白俄羅斯開始咗今場戰爭入面規模最大嘅戰俘交換。
+哥哥: 第二單，係美國特使庫什納同威特科夫，去咗白俄羅斯出席咗俄烏戰爭以嚟最大規模嘅換俘行動，有超過二千名戰俘成功交換返屋企。
 
-哥哥: 第四，烏克蘭局勢成為G20峰會嘅焦點，不過喺人工智能監管方面就冇乜進展。
+妹豬: 呢個算係近期少有嘅好消息啦，希望世界和平多啲啦。
 
-哥哥: 第五，BBC嘅報道指出美國同核心夥伴之間嘅矛盾喺峰會期間表露無遺。
+哥哥: 第三單係英國國家檔案館公開咗1999年嘅舊文件，話前首相貝理雅當時好積極想同普京建立友好關係。第四單就係科技界嘅消息，Apple Vision Pro喺美國大多數門市嘅庫存已經清晒，彭博社話Apple可能正係度「縮減規模」添。最後第五單，就係有個45W、帶埋兩條內置線嘅便攜尿袋做緊特價，跌到30蚊美金咋，旅行真係好啱使。
 
-妹豬: 國際局勢真係亂過spaghetti！咁科技界又有咩玩呀？
+妹豬: 話時話，個尿袋聽落幾抵玩喎！不過時間差不多啦，今日嘅新聞就到呢度。
 
-哥哥: 科技方面，LG將會喺CES 2027展示佢哋RGB LED電視嘅最新進化，就係天藍色色彩，仲有部成116吋嘅超大電視。
-
-妹豬: 天藍色電視？仲要116吋，放喺廳真係大到可以當牆紙用！仲有咩好消息呀？
-
-哥哥: Google宣佈Mac版Gemini已經可以免費幫你搞掂啲繁瑣重複嘅電腦日常工作喇。
-
-妹豬: 正呀！有AI幫手做嘢，我可以偷多陣懶去食早餐添！今日新聞講到呢度，聽日見啦拜拜！
+哥哥: 無錯，各位觀眾如果想知更多詳細資訊，記得繼續留意我哋嘅報道。香港早晨，聽日見！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261216.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261216.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 17:53:28 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261217.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261217.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 10:24:00 +0800</pubDate>
     </item>
   </channel>
 </rss>

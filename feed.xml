@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:29:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:16:52 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Fri, 18 Dec 2026 09:29:09 +0800</pubDate>
+    <pubDate>Sat, 19 Dec 2026 09:16:52 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,15 +19,31 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/18)</title>
-      <description><![CDATA[妹豬: 今日個AI大爆炸呀！
+      <title>早晨！Deep Dive (12/19)</title>
+      <description><![CDATA[妹豬: 嘩！凍到癲咗呀！又話轉涼，搞到我肚餓想食返個即食麵暖下個肚添！
 
-哥哥: 系統故障，唯有聽日再見。
+哥哥: 早晨。天文台話今日有冷鋒南下，日間氣溫會顯著下降架，你食完麵都着多件衫啦。歡迎收睇今日嘅《香港早晨》。
+
+哥哥: 今日本地新聞有三單要留意。第一單，聖誕機票貴到離地，中東局勢搞到皮費重皮，好多香港人寧願去酒店staycation算數。
+
+妹豬: 吓？唔係掛！飛轉機票貴到咁？難怪好多人留港消費啦，唔通去Discovery Bay住酒店嘆世界？
+
+哥哥: 講得啱，不過Discovery Bay最近都幾煩，因爲地下水管爆咗，搞到居民連續兩日冇水沖涼，依家啲家庭爭緊去酒店暫避呢。
+
+妹豬: 慘豬啦！冇水沖涼真係世一痛苦...仲有第三單呢？
+
+哥哥: 第三單係新開嘅東盟相關香港經貿中心，創辦人竟然畀人翻舊帳話以前喺美國涉嫌詐騙，認真出師不利。
+
+哥哥: 國際新聞方面，殺死保險公司CEO嘅路易吉·曼吉奧內被判咗坐監超過35年；另外，有美國軍官因爲喺馬杜羅落台呢件事上賭咗四十萬美元涉嫌電匯詐騙罪成；仲有烏克蘭空襲咗俄羅斯去克里米亞嘅橋樑。
+
+哥哥: 科技方面，OpenAI嘅Skydive語音控制模式已經登陸埋Windows嘅ChatGPT電腦App啦，唔單止macOS有得玩。
+
+妹豬: 正喎！咁我陣間可以用電腦講嘢叫AI幫我叫外賣添！今日時間差不多嘞，大家記得帶遮同埋着夠衫呀，聽日見，拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261218.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261218.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Fri, 18 Dec 2026 09:29:09 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261219.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261219.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 09:16:52 +0800</pubDate>
     </item>
   </channel>
 </rss>

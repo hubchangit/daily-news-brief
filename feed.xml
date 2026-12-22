@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:21:14 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Mon, 21 Dec 2026 09:16:44 +0800</pubDate>
+    <pubDate>Tue, 22 Dec 2026 11:21:14 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,33 +19,31 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/21)</title>
-      <description><![CDATA[妹豬: 哎吔！凍到癲咗呀今朝！著咗三件衫都騰騰震，搞到我想食返個熱辣辣嘅沙爹牛肉麵醫肚呀陰功！
+      <title>早晨！Deep Dive (12/22)</title>
+      <description><![CDATA[妹豬: 嘩！凍冰冰又肚餓，唔係掛，仲要睇住個天咁多雲，個人都懶洋洋呀陰功！
 
-哥哥: 早晨呀妹豬。天文台頭先錄到最低氣溫得9.5度咋，係今入冬以來最低紀錄呀，你梗係凍啦。今日係2026年12月21號，歡迎收睇《香港早晨》。
+哥哥: 早晨。天文台話影響廣東嘅冬季季候風正逐漸緩和，今日大致多雲，日間短暫時間有陽光，吹和緩至清勁北至東北風，大家出門口記得加件衫喇。
 
-哥哥: 入正題先。第一條本地新聞，美國商會阿頭話，香港推廣大灣區同北部都會區嗰陣，一定要保持自己獨特嘅優勢，唔好盲中中呀。
+哥哥: 今日本地焦點新聞有三單。第一單，半山發生嚴重交通意外，一架私家車懷疑失控翻側仲起埋火，司機不幸身亡，警方正調查緊事發原因。
 
-妹豬: 吓？即係我哋香港有咩世一優勢咁巴閉呀？
+妹豬: 真係世一咁得人驚...揸車真係要小心至得，唔好咁快呀！仲有咩新聞呀哥哥？
 
-哥哥: 簡單嚟講即係國際化同埋高度法治囉。另外，今日仲有單校長論壇，主力傾點樣喺AI年代幫啲學生搞掂心理健康，呢個真係好重要。
+哥哥: 第二單，政府最近開咗個電視簡報會，解構中共五中全會精神，強調香港絕對唔可以忽視北京對管治嘅警告。第三單就係聖誕節就嚟到，旅遊業界話聖誕旅客市道有得升，不過大家最關心嘅都係旅客究竟係咪真係肯洗錢。
 
-妹豬: 話時話，頭先返工搭車又聽講國泰航班出事？唔係掛！
+妹豬: 聖誕節梗係要食大餐去玩啦！希望真係旺丁又旺財，咁我哋就有好嘢食喇！
 
-哥哥: 冇錯，國泰一班去新德里嘅航班，尋晚喺香港機場起飛前因為制動系統過熱，搞到要煞停，好彩消防好快到場戒備咋，冇人受傷嘅。
+哥哥: 講完香港，睇埋國際新聞。第一，美國國會喺Nvidia醜聞之後，極速通過咗晶片出口限制法案。第二，烏克蘭嘅扎波羅熱遭受俄軍猛烈空襲，當地市民生活苦不堪言。第三，希臘考古有大發現，喺亞里士多德教過亞歷山大大帝嘅學校裏面，掘到古典時期最靚嘅馬賽克壁畫之一。
 
-哥哥: 睇埋國際新聞。第一，黎巴嫩貝魯特有幾萬名真主黨支持者大型示威，同國家政權衝突越嚟越甘。第二，烏克蘭話再對普京嘅克里米亞大橋發動襲擊，搞到鐵路交通要停駛。第三，以色列前首相納坦雅胡呼籲示威後，特拉維夫有幾千人上街抗議，現任政府話「絕對唔投降」。
+哥哥: 科技方面，美國國會除咗搞晶片出口限制，仲喺爭議聲中投票通過咗續簽《涉外情報監視法》第702條，話會誓言改革喎。
 
-哥哥: 科技界方面， Sonos皇牌嘅Ace頭戴式耳機依家減咗120美金呀，音質勁靚仲有降噪，想買嘢獎勵自己嘅朋友仔可以留意下。
+妹豬: 話時話，講咗咁耐我都係想去食個豐富嘅早餐咋！
 
-妹豬: 嘩聽完個人暖笠笠... 不過我依家真係餓到扁咗，快啲收工去食早餐算喇！
-
-哥哥: 好啦，今日嘅《香港早晨》到此為止，聽日見啦拜拜。
+哥哥: 好啦，今日嘅《香港早晨》到此為止，聽日同一時間再見。
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261221.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261221.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Mon, 21 Dec 2026 09:16:44 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261222.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261222.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 11:21:14 +0800</pubDate>
     </item>
   </channel>
 </rss>

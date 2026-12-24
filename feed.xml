@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:19:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:56:51 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Wed, 23 Dec 2026 10:19:36 +0800</pubDate>
+    <pubDate>Thu, 24 Dec 2026 10:56:51 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,45 +19,39 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/23)</title>
-      <description><![CDATA[妹豬: 嘩！凍冰冰又肚餓，唔係掛，聖誕節快到喇喎，我想食火雞呀！
+      <title>早晨！Deep Dive (12/24)</title>
+      <description><![CDATA[妹豬: 嘩！凍冰冰又肚餓呀，聖誕節唔係要去p.e.p.e.食大餐咩，點解我要喺度做直播嘅？
 
-哥哥: 早晨呀各位香港早晨觀眾。妹豬你冷靜啲先。今日係2026年12月23號，天文台話今日大致天晴，日間溫暖，不過初時離岸及高地間中吹強風，平安夜日間都有陽光㗎。
+哥哥: 早晨呀妹豬。今日係2026年12月24號平安夜呀，天文台話今日日間雖然溫暖，但係聖誕節北風會增強，稍後氣溫會顯著下降㗎！
 
-哥哥: 入正題先。第一單本地新聞，好多內地旅客嚟香港過聖誕，最想去打卡同參加節日燈飾團，睇嚟今年市面好熱鬧喎。
+哥哥: 好啦，入正題先。今日有三單本地重點新聞要講。第一單，機場管理局炒咗個承辦商，話係因為啲推廣員偷旅客電郵地址去造假投票，想幫香港機場喺全球機場調查度攞好成績，真係癲咗！
 
-妹豬: 係咪真係咁誇張呀？佢哋係咪去迫尖沙咀海旁呀？影相真係世一㗎呢度啲燈飾！
+妹豬: 吓？造假做到去國際機場調查度？真係笑大人個口，咁都得嘅！
 
-哥哥: 第二單，東帝汶內閣將會開會，商討係咪繼續推進一個同東盟支持嘅香港貿易中心合作協議，發展酒店同項目。
+哥哥: 第二單，將軍澳靈實醫院入面嗰個有超過六十年歷史嘅山邊小教堂，最近終於迎嚟新篇章，聖誕氣氛依然喺度，算係呢個忙碌社會入面嘅一股清泉啦。
 
-妹豬: 嘩，衝出國際喎香港！
+妹豬: 噏到教堂我都攰，不過聖誕節真係要有啲溫馨嘅嘢嘅。第三單呢？
 
-哥哥: 第三單令人比較傷感，有一位62歲嘅菲律賓籍司機，日前唔小心連人帶車喺停車場衝出欄杆墮樓不幸離世，好多朋友都留言悼念「Manong」。
+哥哥: 第三單係講好多香港學生嘅心聲。唔少細路哥嘅聖誕假期，個個都攬住一疊溫習筆試嘅notes過節，問你死未？究竟香港人係咪唔記得咗點樣去享受繁榮呢？
 
-妹豬: 真係好慘呀... 揸車真係要小心啲先得。
+妹豬: 陰公豬囉！放假都要溫書，世一慘慘豬！講完香港，全球有咩世界大事呀？
 
-哥哥: 睇埋環球快訊。第一，特朗普確認賣咗白宮附近嘅歷史物業畀佢嘅圖書館基金會，畀人質疑25後來價錢太低。
+哥哥: 全球消息方面：第一，俄羅斯喺聖誕停火協議就嚟傾掂檔之際發動空襲，最少造成14人死亡，仲搞到基輔幾萬人冇電用。第二，美國同中國同意將貿易休戰期延長六個月。第三，SpaceX承認因為烏克蘭用得太多無人機，所以故意喺當地限制咗Starlink嘅速度嚟防止被濫用。第四，Tesla第一部冇軚盤嘅Cybercab已經喺德州奧斯汀成功交付畀私人買家喇！第五，有關於晶片限制嘅嘢，特朗普仲考慮緊收緊限制，搞到北京都出聲批評。
 
-妹豬: 下？咁平呀？有冇搞錯呀！
+妹豬: 嘩，Tesla架冇軚盤嘅車真係好科幻！講起科技，今日仲有冇其他好嘢睇呀？
 
-哥哥: 第二，SpaceX成功完成咗歷史性嘅雙回收，Starship火箭嘅上下兩級都成功撈返轉頭。
+哥哥: 有呀，頭先講咗SpaceX故意減慢Starlink速度避風頭，另一邊廂Tesla真係交咗部冇軚盤嘅Cybercab畀地產經紀Matt Holm，呢個真係全自動駕駛嘅一大步嚟㗎！
 
-妹豬: 癲咗！科技真係一日千里。
+妹豬: 正喎！我都想坐下唔使自己揸嘅車，咁就可以喺車上面食早餐啦！
 
-哥哥: 第三，烏克蘭總統澤連斯基宣稱，佢哋自己研發嘅新型彈道導彈頭一次成功擊中俄羅斯目標。
+哥哥: 好啦，今日嘅《香港早晨》差不多到呢度。祝大家平安夜平安！
 
-哥哥: 第四，Grammarly嘅母公司畀咗成300萬至350萬美金，嚟和解一單關於佢地AI「專家審查」功能嘅版權官司。
-
-哥哥: 第五，有數學家挑戰OpenAI同Anthropic，叫佢地唔好淨係域口講解決咗啲數學難題，要攞啲證據出嚟望下。
-
-妹豬: 即係吹水大會啦！講就天下無敵姐。
-
-哥哥: 好啦，今日嘅香港早晨差不多到呢度。聽日平安夜，記得留意天文台天氣預報，拜拜啦！
+妹豬: 拜拜啦大家！聽日聖誕節記得睇我哋呀，拜拜～
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261223.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261223.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Wed, 23 Dec 2026 10:19:36 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261224.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261224.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 10:56:51 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:34:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:21:01 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Fri, 25 Dec 2026 10:34:32 +0800</pubDate>
+    <pubDate>Sat, 26 Dec 2026 10:21:01 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,45 +19,37 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/25)</title>
-      <description><![CDATA[妹豬: 嘩！凍到呢！唔係掛，今日個天咁灰嘅，搞到人又肚餓又眼訓呀陰功！
+      <title>早晨！Deep Dive (12/26)</title>
+      <description><![CDATA[妹豬: 嘩！凍到癲咗呀！今日真係寒到震，搞到我肚餓想食返個熱辣辣嘅孖寶早餐呀！
 
-哥哥: 早晨呀妹豬。天文台話今日有強烈冬季季候風影響，市區最低跌到十四度左右呀，你件衫著夠未先？
+哥哥: 早晨呀妹豬。天文台今日發咗強烈冬季季候風，今早市區跌到12度或以下，新界仲嚴寒添呀，記得着多件衫啦。歡迎收睇今日嘅《香港早晨》。
 
-哥哥: 好啦，講返今日嘅香港新聞。第一樣係兒童保護改革，政府話呢個只係個開始，仲有好多嘢要做去保障細路嘅。
+哥哥: 入正題先，今日同大家睇三單本地重點新聞。第一單，話說有班自稱『飲酒俱樂部但有跑步問題』嘅老友記，聖誕戴住聖誕帽去咗中山紀念公園慈善跑，有131人參與㗎。
 
-妹豬: 真係要嚴格啲呀！啲細路係未來棟樑嚟㗎嘛，絕對唔可以馬虎！
+妹豬: 吓？又跑步又飲酒，唔係掛？咁咪好易醉暈喺度？究竟係跑定係去蒲㗎？
 
-哥哥: 無錯。第二樣，有見及韓風盛行，有福音機構喺香港搞咗個「耶穌生日市集」，入面有好多鎖匙扣、拍立得相卡同毛絨公仔賣添，幾熱鬧下。
+哥哥: 人哋係做善事丫嘛！第二單新聞講到，好多喺香港嘅外國expat（海外專才），好似有個威爾斯老師咁，雖然喺香港投資股票，但始終心郁郁想喺海外買樓建立物業組合。
 
-妹豬: 嘩！有精品買又應節，世一喎！我陣間放工都要去行轉先得！
+妹豬: 哦～即係分散投資啫！香港地買樓咁貴，去外國上車真係唔出奇嘅。咁第三單呢？
 
-哥哥: 第三樣，駐港解放軍軍營喺元旦日會開放昂船洲軍營畀公眾參觀，每日招待四千人，仲要係免費嘅添。
+哥哥: 第三單講有後生仔女去咗行西班牙嘅『聖地牙哥朝聖之路』，有人行咗三日行到腳軟都話值得，真係毅力驚人。
 
-妹豬: 免費入場咁正？我要去睇下啲裝備先得！
+妹豬: 嘩，行幾百公里喎，真係諗起都腳軟，世一體力先做到呀！
 
-哥哥: 跟住睇下國際新聞。第一，俄烏停火協議暫時大致維持到，澤連斯基同普京兩邊都話情況叫穩定。
+哥哥: 好啦，轉頭睇埋國際同科技快訊。國際方面：第一，俄羅斯喺聖誕停火期過後向基輔發動導彈襲擊，市長促請居民去避難；第二，中國警告美國嘅晶片法可能會引發全球經濟混亂同大規模貿易戰；第三，美國聖誕日遭暴風雪吹襲，東北部最重災，超過2700班航班延誤、400班取消；第四，全球各地都有唔同嘅天氣異象；第五，各地經濟復甦步伐不一。
 
-哥哥: 第二，不過前線烏軍就話唔敢鬆懈，話保持緊高度戒備狀態。
+妹豬: 嘩，國際局勢咁緊張，美國又大風雪，真係去邊度旅行都要小心呀！科技嗰邊有咩玩呀哥哥？
 
-哥哥: 第三，美國同加拿大喺平安夜遭受風暴吹襲，搞到航班大亂仲有水浸添。
+哥哥: 科技方面，Meta嘅Instagram阿頭Adam Mosseri最近整咗個300蚊美金嘅Negroni雞尾酒，網民試過話出奇地好飲喎。
 
-哥哥: 第四，歐洲嗰邊都有好多民眾過緊一個唔多安穩嘅白色聖誕。
+妹豬: 300蚊美金一杯調酒？大佬呀，呢杯真係『世一貴』雞尾酒喇，入面係咪含金㗎？我都係去樓下茶餐廳飲杯熱奶茶算數！
 
-哥哥: 第五，好多國際組織都呼籲雙方將停火協議再延長多陣，等大家過個好年。
-
-哥哥: 科技界方面，之前好似劣評如潮嘅AI硬件Rabbit R1最近有大動作，佢哋推出咗OS3軟件升級，搞到成個系統好似「重生」咁話。
-
-妹豬: 真係癲呀！執死雞變翻生，希望今次真係好用啦！
-
-哥哥: 無錯，科技進步真係一日千里。好啦，今日嘅《香港早晨》差不多到呢度。
-
-妹豬: 聽日同一時間記得繼續收睇呀，拜拜！
+哥哥: 哈哈，價值呢家嘢好主觀嘅。今日嘅新聞環節差不多嘞，聽日同一時間再見啦。
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261225.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261225.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Fri, 25 Dec 2026 10:34:32 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261226.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261226.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 10:21:01 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:31:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:09:23 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Sun, 27 Dec 2026 09:31:44 +0800</pubDate>
+    <pubDate>Mon, 28 Dec 2026 10:09:23 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,41 +19,31 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/27)</title>
-      <description><![CDATA[妹豬: 嘩！凍到癲咗呀！M記個豬柳蛋呢？餓死我喇，唔係掛咁凍仲要返工！
+      <title>早晨！Deep Dive (12/28)</title>
+      <description><![CDATA[妹豬: 嘩！凍到癲咗呀！又話乾燥，肚餓到我呢，真係想食返個熱辣辣嘅菠蘿油先返到轉頭呀！
 
-哥哥: 早晨。今日2026年12月27號，天文台啱啱錄得最低氣溫得返8.8度，係今入冬以來最低紀錄，新界仲有啲地方嚴寒添，你食飽暖下先啦。
+哥哥: 早晨。今日係2026年12月28日，天文台話依家受乾燥嘅冬季季候風影響，早上係好寒冷嘅，日間就非常乾燥，陣間出門口記得飲多啖水喇。
 
-哥哥: 入正題先。第一單，維港個「幻彩詠香江」話會完喎，跟住有人提議話搞無人機表演，話可以吸引多啲遊客。
+哥哥: 入正題先。講返頭條新聞，回顧返2026年香港發生咗唔少大事，好似有蔡天鳳案審訊、AI年代嘅騙案，仲有高層人事變動，真係影響咗唔少香港人嘅生活。
 
-妹豬: 吓？冇咗幻彩詠香江？如果真係搞無人機，咁咪世一？起碼好睇過齋開燈先啦！
+妹豬: 真係好多單嘢發生呀！聽講話特首李家超剛剛做完最後一次述職，習主席仲有提及香港要改善得過且過同hea做嘅文化添喎！
 
-哥哥: 第二單，泰國總理安納廷趁住聖誕假期，去咗香港嘅車公廟私人參拜，仲被人影到片放上網添。
+哥哥: 無錯。另外商業房地產方面，有物業顧問行Colliers指出，如果啲寫字樓有認證嘅數碼連接，租金隨時可以高出4.9%架，反映科技配套對商廈嚟講真係世一咁重要。
 
-妹豬: 咦？佢嚟求籤呀？唔知求咗乜呢，係咪求同香港通關買多啲嘢呢？
+哥哥: 睇埋國際新聞。第一，以色列空襲打死咗真主黨指揮官，當地尋日仲搞咗個大型喪禮添。第二，塞爾維亞有學生主導嘅運動，宣佈喺總統大選度贏出。第三，美國駐聯合國大使米高華斯話古巴政權依家好危陣，搞到外界猜測美軍會唔會對佢哋有軍事行動。
 
-哥哥: 第三單，日本撞正「十年一遇」嘅暴風雪，搞到好多香港旅客嘅行程大受影響，航班delay又轉飛。
+妹豬: 嘩，國際局勢咁緊張，真係得人驚呀！
 
-妹豬: 陰功... 聖誕去日本玩變咗去機場跨境坐硬凳，真係慘過食三舊黃蓮。
+哥哥: 科技方面，講下家長界好hit嘅Yoto Mini，呢個小朋友聽故事嘅gadget真係極受歡迎；仲有專家分析中國嘅電動車點樣成為美國車壇嘅極大威脅。
 
-哥哥: 跟住睇下國際新聞。第一，以色列話空襲咗真主黨嘅最高軍事指揮官，係加迪·愛森科特做咗總理之後最大型嘅攻擊。
+妹豬: 電動車依家真係通街都係，唔講咁多喇，我要去搵嘢食醫肚喇！
 
-哥哥: 第二，以色列抗議納坦雅胡嘅示威演變成衝突，大批示威者衝破防線去咗特拉維夫嘅主要公路，防暴警察要用震撼彈。
-
-哥哥: 第三，烏克蘭澤連斯基警告話，喺下次停火之前，可能會有「大規模」嘅俄羅斯空襲，之前基輔、扎波羅熱同敖德薩已經受襲。
-
-哥哥: 第四，美國特朗普政府啱啱認證咗一間公司嘅深海採礦計劃，爭議好大下。
-
-哥哥: 第五，歐洲造到世界級嘅電動車喇，好似2027年出嘅BMW iX3，續航力去到430英里，打低好多對手。
-
-妹豬: 電動車續航咁勁？幾時先輪到香港平民價錢買到呀？
-
-哥哥: 呢啲要慢慢睇。今日嘅香港早晨差不多到嘞，各位聽日見！
+哥哥: 好啦，今日嘅《香港早晨》到此為止，各位聽眾聽日見。
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261227.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261227.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Sun, 27 Dec 2026 09:31:44 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261228.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261228.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 10:09:23 +0800</pubDate>
     </item>
   </channel>
 </rss>

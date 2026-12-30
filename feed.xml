@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:14:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:43:14 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Tue, 29 Dec 2026 12:14:59 +0800</pubDate>
+    <pubDate>Wed, 30 Dec 2026 10:43:14 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,33 +19,35 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/29)</title>
-      <description><![CDATA[妹豬: 嘩！早晨呀咁多位！凍冰冰搞到我肚餓想食番個豐富早餐，仲要搞到個人勁懶... 唔係掛今日又要做節目？
+      <title>早晨！Deep Dive (12/30)</title>
+      <description><![CDATA[妹豬: 嘩！凍冰冰又肚餓，阿哥快啲整啲嘢食畀我！
 
-哥哥: 早晨呀妹豬。收聲啦你，陣間食嘢就最醒。今日係2026年12月29號，天文台話影響廣東嘅冬季季候風正逐漸緩和，正午仲升咗四至六度添呀，晏晝有陽光乾燥，夜晚就大致多雲，吹和緩東至東北風，離岸仲有陣時幾清勁添。
+哥哥: 早晨呀妹豬。食嘢陣先啦，今日2026年12月30號，天文台話今日大致多雲，下午有短暫陽光，吹和緩偏東風，除夕日間仲會幾溫暖添呀。
 
-哥哥: 入正題啦，講返今日香港本地三大焦點新聞。第一單，2026年香港法院依然受到國際高度關注，其中一堆國家安全案件同埋蔡天鳳謀殺案，成為咗今年全城最大型嘅司法審訊。
+哥哥: 入正題先，今日香港有三單重點新聞。第一單，網上竟然有人賣假嘅香港大學考試卷，仲要收成千五蚊人民幣，真係呃錢呃到上太空！
 
-妹豬: 呢單真係全城轟動！咁仲有無第二單呀？
+妹豬: 吓？買假卷去考科咩？買返嚟做裝飾呀？真係癲咗！
 
-哥哥: 第二單，有情侶喺遊戲機中心偷咗一個價值港幣二十萬一千蚊嘅Cartier手鐲，受害人係一個除咗手鐲嘅內地女遊客，依家拉咗嘞。
+哥哥: 第二同第三單就係關於環保嘅。香港有好多後生仔女變咗「綠色創新者」，參加咗「Future Ecopreneur Programme」，將科技變成氣候解決方案，幫有需要嘅社區，真係好犀利架。
 
-妹豬: 嘩！廿幾萬一隻手鐲隨便除低？陣間唔見咗真係喊都無謂！
+妹豬: 呢啲咪係世一囉！後生仔女識得用科技救地球，抵讚！
 
-哥哥: 最後第三單，醫院搞慈善活動真係層出不窮，有醫療集團搞咗個聖誕派對，入面有得玩匹克球同埋食番茄大賽，用嚟為慈善籌款劃上完美句號，又健康又好玩。
+哥哥: 講完本地，睇下國際。美國呢排打咗古巴夏 Habana 一個船廠，搞到聯合國緊急會議度畀中俄鬧爆，古巴人依家好驚跟住落嚟會點。
 
-妹豬: 食番茄大賽？世一喎！如果係食放題我一定去報名！
+妹豬: 唔係掛？美國咁樣搞法，搞到同歐洲盟友都隔咗個省咁，真係世界大亂！
 
-哥哥: 收皮啦你淨係識食。睇埋國際同科技快訊啦：第一，Hasina返唔到國嘅鬧劇，考驗咗印度對孟加拉嘅賭注，仲搞到兩國關係有啲緊張。第二，特朗普話唔會簽署限制AI晶片出口嘅法案，話咁樣會破壞同中國嘅關係，不過都會畀佢照行。第三，新加坡成為全球首個因為Nvidia晶片醜聞而起訴Megaspeed嘅國家。第四，Apple Watch Series 12喺年尾減價，未買聖誕禮物嘅可以買番隻。最後第五，Springer Nature旗下網站因為遭到網絡攻擊，連續幾日都仲係死緊機。
+哥哥: 仲有呀，呢次打擊仲威脅埋重要嘅能源運輸航線，油價分分鐘有影響。科技方面，Meta嘅AI大佬Alexandr Wang竟然話人類好「蠢」，預言未來係一個人類唔使做嘅Post-AI社會。
 
-哥哥: 好啦，今日嘅《香港早晨》差不多到呢度。
+妹豬: 佢話我哋蠢？AI咁大口氣，陣間人類唔做嘢，淨係識食嘢同瞓覺咋喎！
 
-妹豬: 係時候去食早餐啦！各位聽日見拜拜！
+哥哥: 好啦，今日嘅《香港早晨》差不多到呢度。聽日除夕，我哋準時再見！
+
+妹豬: 拜拜啦！記得買多個包畀我呀！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261229.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261229.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Tue, 29 Dec 2026 12:14:59 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261230.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261230.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 10:43:14 +0800</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:40:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:44:53 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Thu, 31 Dec 2026 10:40:55 +0800</pubDate>
+    <pubDate>Fri, 01 Jan 2027 10:44:53 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,35 +19,33 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (12/31)</title>
-      <description><![CDATA[妹豬: 嘩！凍冰冰又濕笠笠，餓到我癲咗呀！有無蛋治食呀？
+      <title>早晨！Deep Dive (01/01)</title>
+      <description><![CDATA[妹豬: 嘩！凍到癲咗呀！又話乾燥，搞到我個肚餓到咕咕聲，世一咁肚餓呀唔係掛！
 
-哥哥: 早晨呀妹豬。食蛋治之前，聽吓今日2026年12月31號嘅《香港早晨》先。今日天氣報告話，冷鋒今晚殺到，氣溫會顯著下降，出門口記得帶多件衫呀。
+哥哥: 早晨。今日2027年1月1號。天文台話冬季季候風正影響華南，今早各區氣溫比昨日跌咗四至六度，天氣清涼又乾燥，吹緊偏北風，出門口記得著多件衫呀。
 
-哥哥: 入正題。第一單本地新聞，葵芳有後生仔34歲嘅Aaron，喺工廈人手搓香，想救亡呢個香港快要消失嘅傳統手工業，真係唔話得。
+哥哥: 入正題先。講返香港新聞，舊年香港其實都幾多 milestone（里程碑），好似有咗第一份五年規劃，經濟又有平穩增長，仲有北部都會區嘅重大工程都動咗土。
 
-妹豬: 嘩，人手搓香咁鬼辛苦，真係世一！唔係掛，咁後生肯做呢行，真係要支持吓喎！
+妹豬: 哦！即係香港好似打機咁，爆咗好多關喎！不過尋晚元旦都幾多新聞，灣仔嗰邊好似出咗事？
 
-哥哥: 第二單，財政司長陳茂波上個月7號同立法會議員講，今個財政年度香港有機會再錄得盈餘，唔使靠地產起樓狂潮都可以圍到數。
+哥哥: 無錯，元旦凌晨喺灣仔發生咗宗慘劇，有個內地女子畀一架的士撞倒之後不幸身亡，警方現正調查緊成件事。另外，環保同氣候變遷都係大問題，WMO話舊年係全球最熱嘅年份之一，香港都要認真諗下點樣應對海平面上升同水浸嘅威脅。
 
-妹豬: 冇地產都可以有盈餘？咁真係奇蹟囉，希望庫房真係水浸啦！
+妹豬: 真係全球暖化搞到地球發燒！咁外國呢？又發生咩大件事？
 
-哥哥: 第三單，建築業界依家學緊點樣用AI嚟起啲更有人性化嘅樓，仲培訓埋高級行政人員，同國際接軌。
+哥哥: 睇吓國際新聞：第一，克什米爾有村莊畀雪崩埋咗，最少60人死亡，天氣惡劣搞到搜救好困難；第二，特朗普喺貿易戰升級，提高咗加拿大汽車關稅，專家話會重創北美汽車業；第三，古巴局勢仲係好緊張，BBC記者喺夏凡納報導話當地經歷緊最艱難嘅一年；第四，美國加州遭受暴雨侵襲，連玫瑰花車遊行都要被迫延期；第五，全球暖化同極端天氣持續影響緊各行各業。
 
-妹豬: AI起樓？咁咪好快起好？陣間幫我起個智能零食倉得唔得先？
+妹豬: 嘩，世界真係亂紛紛！咁科技界有咩新搞作呀？
 
-哥哥: 國際新聞方面。第一，俄烏展開咗第二次48小時停火，去到1月1號夜晚。第二，古巴總統迪亞斯-卡內爾話古巴「絕不向帝國下跪」，事關美軍之前攻擊咗哈瓦那一個船塢。第三，分析指Vance同Rubio喺古巴事件後，要喺2028年總統大選入面行鋼線。第四，EPA環保署撤回咗年底閂網上檔案館嘅死線。第五，美國總統簽咗新法例，禁止涉及戰爭同死亡嘅預測市場賭博。
+哥哥: 科技方面，講緊2026年嘅科技界回顧，今年最大迴響係數據中心嘅反彈，仲有Apple嘅50週年，加上AI嘅大洗牌同埋一啲新奇嘅穿戴裝置，發展真係好快。
 
-哥哥: 科技方面，雖然EPA環保署話唔取消網上檔案館住，但科技界都好關注數據保存嘅問題。
+妹豬: AI又進化喇？真係型到核爆！好啦，新聞講完，我要去搵我嘅早餐醫肚先喇！
 
-妹豬: 好啦好啦，新聞講完，快啲帶我去食早餐啦哥哥！
-
-哥哥: 好，各位觀眾聽日見，拜拜！
+哥哥: 好啦，今日《香港早晨》到此為止。各位觀眾，聽日見。
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20261231.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20261231.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Thu, 31 Dec 2026 10:40:55 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20270101.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20270101.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 10:44:53 +0800</pubDate>
     </item>
   </channel>
 </rss>

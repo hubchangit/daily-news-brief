@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-hk</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:44:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:43:38 +0000</lastBuildDate>
     <itunes:author>AI Team</itunes:author>
     <managingEditor>news@ex.com (AI Team)</managingEditor>
-    <pubDate>Fri, 01 Jan 2027 10:44:53 +0800</pubDate>
+    <pubDate>Sat, 02 Jan 2027 10:43:38 +0800</pubDate>
     <itunes:category text="News"/>
     <itunes:image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_News_icon.png/600px-World_News_icon.png"/>
     <itunes:owner>
@@ -19,33 +19,51 @@
       <itunes:email>news@ex.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>早晨！Deep Dive (01/01)</title>
-      <description><![CDATA[妹豬: 嘩！凍到癲咗呀！又話乾燥，搞到我個肚餓到咕咕聲，世一咁肚餓呀唔係掛！
+      <title>早晨！Deep Dive (01/02)</title>
+      <description><![CDATA[妹豬: 嘩！凍到癲咗！餓到我肚扁扁，阿哥快啲買個熱辣辣嘅菠蘿油嚟救命先得㗎！
 
-哥哥: 早晨。今日2027年1月1號。天文台話冬季季候風正影響華南，今早各區氣溫比昨日跌咗四至六度，天氣清涼又乾燥，吹緊偏北風，出門口記得著多件衫呀。
+哥哥: 早晨呀。天文台話今日冬季季候風正影響華南，大致多雲同埋乾燥，天氣清涼，陣間晏晝先至會有一兩陣陽光。食菠蘿油之前，聽咗今日嘅《香港早晨》先啦。
 
-哥哥: 入正題先。講返香港新聞，舊年香港其實都幾多 milestone（里程碑），好似有咗第一份五年規劃，經濟又有平穩增長，仲有北部都會區嘅重大工程都動咗土。
+哥哥: 第一則新聞講英國又再出報告對香港政局指指點點，明明根本冇立場去講三講四。
 
-妹豬: 哦！即係香港好似打機咁，爆咗好多關喎！不過尋晚元旦都幾多新聞，灣仔嗰邊好似出咗事？
+妹豬: 真係得閒得滯！人哋香港點發展關佢哋蛋治咩，仲喺度搞三搞四，真係阻住地球轉！
 
-哥哥: 無錯，元旦凌晨喺灣仔發生咗宗慘劇，有個內地女子畀一架的士撞倒之後不幸身亡，警方現正調查緊成件事。另外，環保同氣候變遷都係大問題，WMO話舊年係全球最熱嘅年份之一，香港都要認真諗下點樣應對海平面上升同水浸嘅威脅。
+哥哥: 第二則係關於幼稚園請英文老師嘅。話說好多家長因為官方指引唔清晰，成日要求啲老師要「金髮、芭比咁樣」，搞到請人好受限制。
 
-妹豬: 真係全球暖化搞到地球發燒！咁外國呢？又發生咩大件事？
+妹豬: 吓？唔係掛！請老師又唔係去選美，最緊要識教啫，關個樣係咪Barbie咩事呀？啲家長真係識得搞笑！
 
-哥哥: 睇吓國際新聞：第一，克什米爾有村莊畀雪崩埋咗，最少60人死亡，天氣惡劣搞到搜救好困難；第二，特朗普喺貿易戰升級，提高咗加拿大汽車關稅，專家話會重創北美汽車業；第三，古巴局勢仲係好緊張，BBC記者喺夏凡納報導話當地經歷緊最艱難嘅一年；第四，美國加州遭受暴雨侵襲，連玫瑰花車遊行都要被迫延期；第五，全球暖化同極端天氣持續影響緊各行各業。
+哥哥: 第三則新聞，破邊洲呢個地質公園景點喺元旦日竟然有超過三分之一嘅預約旅客冇去到，認真浪費quota。
 
-妹豬: 嘩，世界真係亂紛紛！咁科技界有咩新搞作呀？
+妹豬: 嘥晒啲靚位啦！咁世一嘅靚景都有人甩底，唔去早響吖嘛，仲要阻住其他人去打卡！
 
-哥哥: 科技方面，講緊2026年嘅科技界回顧，今年最大迴響係數據中心嘅反彈，仲有Apple嘅50週年，加上AI嘅大洗牌同埋一啲新奇嘅穿戴裝置，發展真係好快。
+哥哥: 嚟到環球新聞速遞。第一，克什米爾有村莊發生雪崩，村民因為通訊斷咗同路面被封，焗住要自己徒手掘人搵生還者。
 
-妹豬: AI又進化喇？真係型到核爆！好啦，新聞講完，我要去搵我嘅早餐醫肚先喇！
+妹豬: 真係慘到極點，天災已經夠恐怖，仲要孤立無援……
 
-哥哥: 好啦，今日《香港早晨》到此為止。各位觀眾，聽日見。
+哥哥: 第二，BBC記者去咗古巴哈瓦那一個俾美軍空襲過嘅船廠同軍事設施入面視察。
+
+妹豬: 咁大劑？又打仗咁話。
+
+哥哥: 第三，古巴官方強調話嗰度俾美軍針對嘅無人機全部都係「防禦」性質嘅，裏面有成30架空中同50架海上無人機，冇一個係用嚟攻擊嘅。
+
+妹豬: 佢話防禦就防禦咩，美國大佬邊會咁易信呀。
+
+哥哥: 第四，仲有關於科技嘅消息，Plaud AI語音記錄器俾黑客入侵咗，好多人嘅私密錄音同對話可能已經外洩。
+
+妹豬: 大鑊！咁以後講秘密唔可以用呢啲AI架生喇，私隱完全冇晒保障！
+
+哥哥: 第五，Google宣佈加價，Pixel 11系列全面貴咗，其中512GB型號由1019蚊加到1099蚊美金。
+
+妹豬: 吓？又加價？銀紙真係越來越唔見洗，手機又愈嚟愈貴，肉赤死我喇！
+
+哥哥: 好啦，今日嘅新聞同天氣資訊差不多係咁，記得着多件衫保暖。
+
+妹豬: 冇錯！大家出門口小心冷親呀。聽日同一時間再見啦，拜拜！
 
 ]]></description>
-      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20270101.mp3</guid>
-      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20270101.mp3" length="9000000" type="audio/mpeg"/>
-      <pubDate>Fri, 01 Jan 2027 10:44:53 +0800</pubDate>
+      <guid isPermaLink="false">https://hubchangit.github.io/daily-news-brief/brief_20270102.mp3</guid>
+      <enclosure url="https://hubchangit.github.io/daily-news-brief/brief_20270102.mp3" length="9000000" type="audio/mpeg"/>
+      <pubDate>Sat, 02 Jan 2027 10:43:38 +0800</pubDate>
     </item>
   </channel>
 </rss>
